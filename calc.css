@@ -1,0 +1,132 @@
+*{
+    /* outline: 1px solid red; */
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+    height: 100vh;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#midrow{
+    display: flex;
+    justify-content: center;
+}
+
+#calc{
+  aspect-ratio: 223/385;
+  flex: 0 1 20%;
+  min-width: 320px;  
+  border-radius: 18% / 10.425%;
+  outline: 1px solid red;
+  display: flex;
+  flex-direction: column;
+}
+
+#numpad{
+  flex: 2 1 0;
+  display: flex;
+  padding: 8%;
+}
+
+#display-cutout{
+    flex: 1 1 0;
+    background-color: gray;
+    margin: 5% 5% -4% 5%;
+    border-radius: 16% / 30% ;
+    display: flex;
+
+}
+
+.numpadrows{
+    display: flex;
+}
+
+.numpadrows > * {
+    flex: 1 1 0;
+    border-radius: 36%;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* aspect-ratio: 1; */
+    margin: 1.5%;
+}
+
+
+
+#numpad-right{
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+
+
+#numpad-left{
+    flex: 3 1 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+#numpad-left > * {
+    flex: 1 1 0;
+}
+
+#divide, #multiply, #subtract{
+    flex: 1 1 0;
+    border-radius: 36%;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* aspect-ratio: 1; */
+    margin: 3.5%;
+}
+#equal{
+    flex: 2 1 0;
+    border-radius: 36% / 18%;
+    background-color: blueviolet;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* aspect-ratio: 1/2; */
+    margin: 3.5%;
+
+}
+
+#zero{
+    flex: 2 1 0;
+    /* aspect-ratio: 2/1; */
+    border-radius: 18% / 36%;
+
+}
+
+#decimal{
+    flex: 1 1 0;
+    /* aspect-ratio: 1; */
+}
+
+#display{
+
+
+    margin: 5% 5% 5% 5%;
+    flex: 1;
+    border-radius: 14% / 25% ;
+    background-color: black;
+}
+
+/* #zerodecimalrow{
+    
+} */
+
+
