@@ -123,6 +123,9 @@ body{
     flex: 1;
     border-radius: 14% / 25% ;
     background-color: black;
+    text-align: right;
+    color: white;
+    
 }
 
 /* #zerodecimalrow{
