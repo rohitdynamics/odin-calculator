@@ -25,15 +25,17 @@ body{
   flex: 0 1 20%;
   min-width: 320px;  
   border-radius: 18% / 10.425%;
-  outline: 1px solid red;
+  /* outline: 1px solid red; */
   display: flex;
   flex-direction: column;
+  background-color: #222222;
 }
 
 #numpad{
   flex: 2 1 0;
   display: flex;
   padding: 8%;
+  color: #E0E0E0;
 }
 
 #display-cutout{
@@ -52,12 +54,14 @@ body{
 .numpadrows > * {
     flex: 1 1 0;
     border-radius: 36%;
-    background-color: blueviolet;
+    background-color: rgb(83, 83, 83);
     display: flex;
     align-items: center;
     justify-content: center;
     /* aspect-ratio: 1; */
     margin: 1.5%;
+    font-weight: 800;
+    font-size: 140%;
 }
 
 
@@ -91,6 +95,9 @@ body{
     justify-content: center;
     /* aspect-ratio: 1; */
     margin: 3.5%;
+    background-color: #00D2FF;
+    font-weight: 800;
+    font-size: 140%;
 }
 #equal{
     flex: 2 1 0;
@@ -101,6 +108,9 @@ body{
     justify-content: center;
     /* aspect-ratio: 1/2; */
     margin: 3.5%;
+    background-color: #FF9100;
+    font-weight: 800;
+    font-size: 140%;
 
 }
 
@@ -117,15 +127,31 @@ body{
 }
 
 #display{
-
-
     margin: 5% 5% 5% 5%;
     flex: 1;
     border-radius: 14% / 25% ;
     background-color: black;
     text-align: right;
     color: white;
-    
+    font-weight: 800;
+    font-size: 300%;
+    color: #00D2FF;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 5%;
+    padding-left: 5%;
+    overflow-wrap: anywhere;
+}
+
+#add{
+    background-color: #00D2FF;
+    font-weight: 800;
+    font-size: 140%;
+}
+
+#AC, #DEL{
+   background-color: #FF9100; 
 }
 
 /* #zerodecimalrow{
